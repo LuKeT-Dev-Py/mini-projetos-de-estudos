@@ -1,11 +1,12 @@
 # Mini projetos de estudos em Python
 
-Cinco aplicações de terminal desenvolvidas por João Antônio (LuKeT-Dev-Py) durante a prática de Python. Cada projeto tem código próprio, exemplos de uso e instruções de execução.
+Seis aplicações de terminal desenvolvidas por João Antônio (LuKeT-Dev-Py) durante a prática de Python. Cada projeto tem código próprio, exemplos de uso e instruções de execução.
 
 ## Escolha um projeto
 
 | Projeto | O que faz | Conceitos aplicados | Armazenamento |
 | --- | --- | --- | --- |
+| [Diário de Bugs](diario-de-bugs/) | Registra bugs, filtra os abertos e permite marcar um item como resolvido. | Listas, dicionários, funções, módulos, validação e seleção por número. | Memória |
 | [Checklist de Estudos](checklist-de-estudos/) | Cadastra duas tarefas e permite marcá-las como concluídas. | Listas, dicionários, funções, módulos, validação e seleção por índice. | Memória |
 | [Lista de Leituras](lista-de-leituras/) | Cadastra títulos e os recupera ao reabrir. | Funções, módulos, validação, exceções e arquivos JSON. | JSON |
 | [Analisador de Textos](analisador-de-textos/) | Conta palavras e caracteres e permite novas análises. | Strings, dicionários, funções, módulos e tratamento de entradas. | Sem histórico salvo |
