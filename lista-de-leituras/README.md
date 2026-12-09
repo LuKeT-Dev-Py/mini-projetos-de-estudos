@@ -8,7 +8,7 @@ Aplicação de terminal para cadastrar títulos, consultar a lista e recuperar o
 - Listagem dos títulos e da quantidade cadastrada.
 - Menu com tratamento de entradas não numéricas e opções inexistentes.
 - Carregamento dos registros ao iniciar e gravação da lista completa após cada cadastro válido.
-- Tratamento de arquivo ausente e JSON vazio ou malformado.
+- Tratamento de arquivo ausente e de JSON vazio, malformado ou que não contenha uma lista de textos.
 
 ## Como executar
 
@@ -58,10 +58,11 @@ Os títulos ficam em `leituras_treino_quarta.json`, como uma lista de strings em
 | `[]` | Abre com lista vazia. |
 | Arquivo ausente | Avisa, começa em memória e cria o arquivo somente após um cadastro válido. |
 | Arquivo sem conteúdo ou JSON malformado | Avisa, não abre o menu e preserva o conteúdo. |
+| JSON válido com estrutura incorreta, como `{}` ou `[1]` | Avisa que o formato não é o esperado, não abre o menu e preserva o arquivo. |
 
 Sair sem cadastrar e digitar opções inválidas não provocam gravação. Um arquivo vazio é diferente de `[]`, que representa uma lista vazia válida.
 
-A estrutura esperada é uma lista de títulos em texto. A validação dessa estrutura após a leitura e o tratamento de falhas de gravação ainda não estão implementados. Também não há edição nem exclusão de títulos.
+A lista e o tipo de cada título são verificados na leitura. O tratamento de falhas de gravação ainda não está implementado. Também não há edição nem exclusão de títulos.
 
 ## Organização
 

@@ -17,6 +17,9 @@ except FileNotFoundError:
 except json.JSONDecodeError:
     print(f'caminho: {caminho}, não pode ser lido.')
     pode_iniciar = False
+except ValueError as erro:
+    print(f'Não foi possível carregar {caminho}: {erro}')
+    pode_iniciar = False
 
 
 while pode_iniciar:
