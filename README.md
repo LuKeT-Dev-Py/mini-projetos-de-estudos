@@ -4,14 +4,14 @@ Seis aplicações de terminal desenvolvidas por João Antônio (LuKeT-Dev-Py) du
 
 ## Escolha um projeto
 
-| Projeto | O que faz | Conceitos aplicados | Armazenamento |
-| --- | --- | --- | --- |
-| [Diário de Bugs](diario-de-bugs/) | Registra bugs, filtra os abertos e permite marcar um item como resolvido. | Listas, dicionários, funções, módulos, validação e seleção por número. | Memória |
-| [Checklist de Estudos](checklist-de-estudos/) | Cadastra duas tarefas e permite marcá-las como concluídas. | Listas, dicionários, funções, módulos, validação e seleção por índice. | Memória |
-| [Lista de Leituras](lista-de-leituras/) | Cadastra títulos e os recupera ao reabrir. | Funções, módulos, validação, exceções e arquivos JSON. | JSON |
-| [Analisador de Textos](analisador-de-textos/) | Conta palavras e caracteres e permite novas análises. | Strings, dicionários, funções, módulos e tratamento de entradas. | Sem histórico salvo |
-| [Registro de Estudos](registro-de-estudos/) | Registra sessões e soma o tempo estudado. | Listas, dicionários, funções, laços e validações. | Memória |
-| [Quiz no Terminal](quiz-no-terminal/) | Apresenta duas perguntas e calcula pontuação e entradas inválidas. | Condicionais, laços, contadores e normalização de strings. | Memória |
+| Projeto | O que faz | Conceitos aplicados | Armazenamento | Comando na pasta do projeto |
+| --- | --- | --- | --- | --- |
+| [Diário de Bugs](diario-de-bugs/) | Registra bugs, filtra os abertos e permite marcar um item como resolvido. | Listas, dicionários, funções, módulos, validação e seleção por número. | Memória | `python3 main.py` |
+| [Checklist de Estudos](checklist-de-estudos/) | Cadastra duas tarefas e permite marcá-las como concluídas. | Listas, dicionários, funções, módulos, validação e seleção por índice. | Memória | `python3 tarefas.py` |
+| [Lista de Leituras](lista-de-leituras/) | Cadastra títulos e os recupera ao reabrir. | Funções, módulos, validação, exceções e arquivos JSON. | JSON | `python3 main.py` |
+| [Analisador de Textos](analisador-de-textos/) | Conta palavras e caracteres e permite novas análises. | Strings, dicionários, funções, módulos e tratamento de entradas. | Sem histórico salvo | `python3 main.py` |
+| [Registro de Estudos](registro-de-estudos/) | Registra sessões e soma o tempo estudado. | Listas, dicionários, funções, laços e validações. | Memória | `python3 main.py` |
+| [Quiz no Terminal](quiz-no-terminal/) | Apresenta duas perguntas e calcula pontuação e entradas inválidas. | Condicionais, laços, contadores e normalização de strings. | Memória | `python3 main.py` |
 
 Para observar persistência entre execuções, comece pela Lista de Leituras. Para uma demonstração rápida de validação e fluxo no terminal, experimente o Registro de Estudos.
 
@@ -19,7 +19,7 @@ Para observar persistência entre execuções, comece pela Lista de Leituras. Pa
 
 Não há dependências externas. Os exemplos foram conferidos com Python 3.12.14; o Analisador de Textos e o Checklist de Estudos exigem **Python 3.12 ou superior** pela sintaxe utilizada. Veja os requisitos individuais nos READMEs.
 
-Clone uma vez e entre na pasta do projeto escolhido:
+Clone uma vez. Depois, entre na pasta do projeto escolhido e use o comando da tabela. Exemplo para o Registro de Estudos:
 
 ```bash
 git clone https://github.com/LuKeT-Dev-Py/mini-projetos-de-estudos.git
@@ -28,7 +28,7 @@ cd registro-de-estudos
 python3 main.py
 ```
 
-No Windows, dentro da mesma pasta, use `py main.py` ou `python main.py`. Para executar outro projeto, volte à raiz do repositório e entre na pasta correspondente.
+No Windows, substitua `python3` por `py` ou `python`, mantendo o nome do arquivo da tabela. Para trocar de projeto, volte à raiz do repositório antes de entrar na outra pasta.
 
 ## Escopo
 
