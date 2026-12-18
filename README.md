@@ -1,11 +1,12 @@
 # Mini projetos de estudos em Python
 
-Seis aplicações de terminal desenvolvidas por João Antônio (LuKeT-Dev-Py) durante a prática de Python. Cada projeto tem código próprio, exemplos de uso e instruções de execução.
+Sete aplicações de terminal desenvolvidas por João Antônio (LuKeT-Dev-Py) durante a prática de Python. Cada projeto tem código próprio, exemplos de uso e instruções de execução.
 
 ## Escolha um projeto
 
 | Projeto | O que faz | Conceitos aplicados | Armazenamento | Comando na pasta do projeto |
 | --- | --- | --- | --- | --- |
+| [Controle de Empréstimos](controle-de-emprestimos/) | Cadastra, lista e registra devoluções de materiais, preservando os registros entre execuções. | Funções, dicionários, validação e arquivos JSON. | JSON | `python3 main.py` |
 | [Diário de Bugs](diario-de-bugs/) | Registra bugs, filtra os abertos e permite marcar um item como resolvido. | Listas, dicionários, funções, módulos, validação e seleção por número. | Memória | `python3 main.py` |
 | [Checklist de Estudos](checklist-de-estudos/) | Cadastra duas tarefas e permite marcá-las como concluídas. | Listas, dicionários, funções, módulos, validação e seleção por índice. | Memória | `python3 tarefas.py` |
 | [Lista de Leituras](lista-de-leituras/) | Cadastra títulos e os recupera ao reabrir. | Funções, módulos, validação, exceções e arquivos JSON. | JSON | `python3 main.py` |
@@ -13,11 +14,11 @@ Seis aplicações de terminal desenvolvidas por João Antônio (LuKeT-Dev-Py) du
 | [Registro de Estudos](registro-de-estudos/) | Registra sessões e soma o tempo estudado. | Listas, dicionários, funções, laços e validações. | Memória | `python3 main.py` |
 | [Quiz no Terminal](quiz-no-terminal/) | Apresenta duas perguntas e calcula pontuação e entradas inválidas. | Condicionais, laços, contadores e normalização de strings. | Memória | `python3 main.py` |
 
-Para observar persistência entre execuções, comece pela Lista de Leituras. Para uma demonstração rápida de validação e fluxo no terminal, experimente o Registro de Estudos.
+Para observar persistência entre execuções, comece pelo Controle de Empréstimos ou pela Lista de Leituras. Para uma demonstração rápida de validação e fluxo no terminal, experimente o Registro de Estudos.
 
 ## Como executar
 
-Não há dependências externas. Os exemplos foram conferidos com Python 3.12.14; o Analisador de Textos e o Checklist de Estudos exigem **Python 3.12 ou superior** pela sintaxe utilizada. Veja os requisitos individuais nos READMEs.
+Não há dependências externas. Os exemplos foram conferidos com Python 3.12.14; o Analisador de Textos, o Checklist de Estudos e o Controle de Empréstimos exigem **Python 3.12 ou superior** pela sintaxe utilizada. Veja os requisitos individuais nos READMEs.
 
 Clone uma vez. Depois, entre na pasta do projeto escolhido e use o comando da tabela. Exemplo para o Registro de Estudos:
 
