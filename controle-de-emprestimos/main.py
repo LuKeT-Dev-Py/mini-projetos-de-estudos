@@ -2,9 +2,12 @@ from emprestimos import (criar_emprestimo,
 formatar_emprestimo, indice_da_escolha,
 carregar_emprestimos, salvar_emprestimos)
 import json
+from pathlib import Path
+
+CAMINHO_EMPRESTIMOS = Path(__file__).resolve().parent / 'emprestimos.json'
 
 try:
-    lista_d_emprestimos = carregar_emprestimos('emprestimos.json')
+    lista_d_emprestimos = carregar_emprestimos(CAMINHO_EMPRESTIMOS)
 except FileNotFoundError:
     print("Arquivo não existe!")
     lista_d_emprestimos = []
@@ -52,7 +55,7 @@ while True:
 
         if emprestimo is not None:
             lista_d_emprestimos.append(emprestimo)
-            salvar_emprestimos(lista_d_emprestimos, 'emprestimos.json')
+            salvar_emprestimos(lista_d_emprestimos, CAMINHO_EMPRESTIMOS)
         else:
             print('Cadastro invalido.')
 
@@ -83,7 +86,7 @@ while True:
         indice = indice_da_escolha(solicitacao, len(lista_d_emprestimos))
         if indice is not None:
             lista_d_emprestimos[indice]['estado'] = 'devolvido'
-            salvar_emprestimos(lista_d_emprestimos, 'emprestimos.json')
+            salvar_emprestimos(lista_d_emprestimos, CAMINHO_EMPRESTIMOS)
         else:
             print('Escolha invalida!')
             continue
